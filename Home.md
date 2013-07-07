@@ -1,4 +1,4 @@
-Welcome to the xqs wiki!
+Welcome to the XQS wiki!
 
 I'll be adding to this as I go along.
 
